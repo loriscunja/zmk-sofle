@@ -92,26 +92,14 @@
             bindings = <&kp Z>, <&kp BSLH>;
         };
 
-        /* Macro for š (U+0161) - Windows: Alt+0154 (numpad) */
-        macro_s_caron: macro_s_caron {
-            compatible = "zmk,behavior-macro";
-            label = "S_CARON";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press &kp LALT>,
-                <&macro_tap &kp N0>,
-                <&macro_tap &kp N1>,
-                <&macro_tap &kp N5>,
-                <&macro_tap &kp N4>,
-                <&macro_release &kp LALT>;
-        };
+
 
         td_s: tap_dance_s {
             compatible = "zmk,behavior-tap-dance";
             label = "TD_S";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&kp S>, <&macro_s_caron>;
+            bindings = <&kp S>, <&kp LEFT_BRACKET>;
         };
 
         td_c: tap_dance_c {
