@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - '&td_lbrc'
+  - {t: '[', s: '{'}
   - $$mdi:apple-keyboard-caps$$
   - A
   - '&td_s'
@@ -103,8 +103,8 @@ layers:
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - {t: \, s: '|'}
-  - {t: \, s: '|'}
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
   - {t: '$$mdi:transfer$$', type: trans}
   - RGB OFF
   - RGB ON
