@@ -213,3 +213,4 @@
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
     };
+};
