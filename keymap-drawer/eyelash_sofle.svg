@@ -367,7 +367,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-1.2em">RGB</tspan><tspan x="0" dy="1.2em">HUE</tspan><tspan x="0" dy="1.2em">RED</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 60%">RGB</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">COLOR</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">HSB(0,100…</tspan>
 </text>
 </g>
 <g transform="translate(28, 112)" class="key keypos-13">
@@ -718,7 +718,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-1.2em">RGB</tspan><tspan x="0" dy="1.2em">HUE</tspan><tspan x="0" dy="1.2em">BLUE</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 60%">RGB</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">COLOR</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">HSB(240,1…</tspan>
 </text>
 </g>
 <g transform="translate(28, 112)" class="key trans keypos-13">
@@ -1084,7 +1084,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-1.2em">RGB</tspan><tspan x="0" dy="1.2em">HUE</tspan><tspan x="0" dy="1.2em">GREEN</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 60%">RGB</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">COLOR</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">HSB(120,1…</tspan>
 </text>
 </g>
 <g transform="translate(28, 112)" class="key trans keypos-13">
@@ -1433,7 +1433,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-1.2em">RGB</tspan><tspan x="0" dy="1.2em">HUE</tspan><tspan x="0" dy="1.2em">PURPLE</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 60%">RGB</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">COLOR</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">HSB(270,1…</tspan>
 </text>
 </g>
 <g transform="translate(28, 112)" class="key trans keypos-13">
@@ -1773,7 +1773,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-1.2em">RGB</tspan><tspan x="0" dy="1.2em">HUE</tspan><tspan x="0" dy="1.2em">CYAN</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 60%">RGB</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">COLOR</tspan><tspan x="0" dy="1.2em" style="font-size: 60%">HSB(180,1…</tspan>
 </text>
 </g>
 <g transform="translate(28, 112)" class="key trans keypos-13">
