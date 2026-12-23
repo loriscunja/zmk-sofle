@@ -83,31 +83,38 @@
             bindings = <&kp>, <&mo>;
         };
 
-        /* User's custom tap-dance behaviors */
-        td_z: tap_dance_z {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_Z";
-            #binding-cells = <0>;
+        /* Slovenian accented chars on hold (tap = base letter) */
+        hm_z: hm_z {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HM_Z";
+            #binding-cells = <2>;
             tapping-term-ms = <200>;
-            bindings = <&kp Z>, <&kp BSLH>;
+            quick-tap-ms = <150>;
+            require-prior-idle-ms = <125>;
+            flavor = "tap-preferred";
+            bindings = <&kp>, <&kp>;
         };
 
-
-
-        td_s: tap_dance_s {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_S";
-            #binding-cells = <0>;
+        hm_s: hm_s {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HM_S";
+            #binding-cells = <2>;
             tapping-term-ms = <200>;
-            bindings = <&kp S>, <&kp LEFT_BRACKET>;
+            quick-tap-ms = <150>;
+            require-prior-idle-ms = <125>;
+            flavor = "tap-preferred";
+            bindings = <&kp>, <&kp>;
         };
 
-        td_c: tap_dance_c {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_C";
-            #binding-cells = <0>;
+        hm_c: hm_c {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HM_C";
+            #binding-cells = <2>;
             tapping-term-ms = <200>;
-            bindings = <&kp C>, <&kp SEMI>;
+            quick-tap-ms = <150>;
+            require-prior-idle-ms = <125>;
+            flavor = "tap-preferred";
+            bindings = <&kp>, <&kp>;
         };
 
 
@@ -145,8 +152,8 @@
             bindings = <
 &kp GRAVE   &kp N1     &kp N2        &kp N3        &kp N4  &kp N5            &kp UP_ARROW     &kp N6     &kp N7  &kp N8     &kp N9           &kp N0      &rgb_ug RGB_HUE_RED
 &kp TAB     &kp Q      &kp W         &kp E         &kp R   &kp T             &kp DOWN_ARROW   &kp Y      &kp U   &kp I      &kp O            &kp P       &kp BACKSPACE
-&kp ESC     &kp A      &td_s         &kp D         &kp F   &kp G             &kp LEFT_ARROW   &kp H      &kp J   &kp K      &kp L            &kp SEMI    &kp APOS
-&kp LSHFT   &td_z      &kp X         &td_c         &kp V   &kp B             &kp RIGHT_ARROW  &kp N      &kp M   &kp COMMA  &kp DOT          &kp FSLH    &kp RSHFT
+&kp ESC     &kp A      &hm_s S LBRC  &kp D         &kp F   &kp G             &kp LEFT_ARROW   &kp H      &kp J   &kp K      &kp L            &kp SEMI    &kp APOS
+&kp LSHFT   &hm_z Z BSLH &kp X        &hm_c C SEMI  &kp V   &kp B             &kp RIGHT_ARROW  &kp N      &kp M   &kp COMMA  &kp DOT          &kp FSLH    &kp RSHFT
 &kp C_MUTE  &kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mo 2   &tap_h ENTER 2    &tap_h SPACE 1        &kp SPACE  &mo 3   &mo 1      &kp RIGHT_SHIFT  &kp DELETE
             >;
 
