@@ -150,7 +150,7 @@
 
         layer0 {
             bindings = <
-&kp GRAVE   &kp N1     &kp N2        &kp N3        &kp N4  &kp N5            &kp UP_ARROW     &kp N6     &kp N7  &kp N8     &kp N9           &kp N0      &rgb_ug RGB_HUE_RED
+&kp GRAVE   &kp N1     &kp N2        &kp N3        &kp N4  &kp N5            &kp UP_ARROW     &kp N6     &kp N7  &kp N8     &kp N9           &kp N0      &rgb_ug RGB_COLOR_HSB(0,100,100)
 &kp TAB     &kp Q      &kp W         &kp E         &kp R   &kp T             &kp DOWN_ARROW   &kp Y      &kp U   &kp I      &kp O            &kp P       &kp BACKSPACE
 &kp ESC     &kp A      &hm_s S LBRC  &kp D         &kp F   &kp G             &kp LEFT_ARROW   &kp H      &kp J   &kp K      &kp L            &kp SEMI    &kp APOS
 &kp LSHFT   &hm_z Z BSLH &kp X        &hm_c C SEMI  &kp V   &kp B             &kp RIGHT_ARROW  &kp N      &kp M   &kp COMMA  &kp DOT          &kp FSLH    &kp RSHFT
@@ -163,7 +163,7 @@
 
         layer_1 {
             bindings = <
-&kp GRAVE   &kp F1           &kp F2          &kp F3           &kp F4           &kp F5             &mmv MOVE_UP     &kp F6           &kp F7           &kp F8      &kp F9     &kp F10           &rgb_ug RGB_HUE_BLUE
+&kp GRAVE   &kp F1           &kp F2          &kp F3           &kp F4           &kp F5             &mmv MOVE_UP     &kp F6           &kp F7           &kp F8      &kp F9     &kp F10           &rgb_ug RGB_COLOR_HSB(240,100,100)
 &trans      &kp GRAVE        &mkp LCLK       &mkp MCLK        &mkp RCLK        &mkp MB4           &mmv MOVE_DOWN   &kp HOME         &kp PG_UP        &kp PG_DN   &kp END    &kp MINUS         &kp F12
 &trans      &kp TILDE        &trans          &trans           &trans           &mkp MB5           &mmv MOVE_LEFT   &kp LEFT         &kp DOWN         &kp UP      &kp RIGHT  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
 &trans      &rgb_ug RGB_OFF  &rgb_ug RGB_ON  &rgb_ug RGB_EFF  &rgb_ug RGB_EFR  &rgb_ug RGB_SPI    &mmv MOVE_RIGHT  &rgb_ug RGB_BRI  &rgb_ug RGB_BRD  &kp INSERT  &kp F11    &kp F12           &trans
@@ -176,7 +176,7 @@
 
         layer_2 {
             bindings = <
-&kp TILDE  &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &mmv MOVE_UP     &kp F6  &kp F7  &kp F8      &kp F9     &kp F10      &rgb_ug RGB_HUE_GREEN
+&kp TILDE  &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &mmv MOVE_UP     &kp F6  &kp F7  &kp F8      &kp F9     &kp F10      &rgb_ug RGB_COLOR_HSB(120,100,100)
 &trans     &bt BT_CLR    &bt BT_CLR_ALL  &trans        &trans        &trans          &mmv MOVE_DOWN   &trans  &trans  &kp F11     &kp F12    &kp UNDER    &kp PLUS
 &trans     &out OUT_USB  &out OUT_BLE    &trans        &trans        &trans          &mmv MOVE_LEFT   &trans  &trans  &trans      &trans     &kp LBRC     &kp RBRC
 &trans     &sys_reset    &trans          &bootloader   &trans        &trans          &mmv MOVE_RIGHT  &trans  &trans  &sys_reset  &soft_off  &bootloader  &trans
@@ -189,7 +189,7 @@
 
         layer_3 {
             bindings = <
-&trans  &kp N1    &kp N2         &kp N3     &kp N4      &kp N5         &trans  &kp N6     &kp N7                &kp N8                 &kp N9            &kp N0             &rgb_ug RGB_HUE_PURPLE
+&trans  &kp N1    &kp N2         &kp N3     &kp N4      &kp N5         &trans  &kp N6     &kp N7                &kp N8                 &kp N9            &kp N0             &rgb_ug RGB_COLOR_HSB(270,100,100)
 &trans  &kp EXCL  &kp AT         &kp HASH   &kp DOLLAR  &kp PERCENT    &trans  &kp CARET  &kp AMPS              &kp ASTRK              &kp N9            &kp N0             &trans
 &trans  &trans    &kp KP_DIVIDE  &kp MINUS  &kp PLUS    &kp PIPE       &trans  &kp EQUAL  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans
 &trans  &trans    &trans         &trans     &trans      &kp UNDER      &trans  &kp BSLH   &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp LESS_THAN     &kp GREATER_THAN   &trans
@@ -202,7 +202,7 @@
 
         layer_4 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &rgb_ug RGB_HUE_CYAN
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &rgb_ug RGB_COLOR_HSB(180,100,100)
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
