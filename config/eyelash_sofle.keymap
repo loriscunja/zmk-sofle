@@ -80,6 +80,9 @@
             label = "TAP_H";
             #binding-cells = <2>;
             tapping-term-ms = <200>;
+            quick-tap-ms = <150>;
+            require-prior-idle-ms = <120>;
+            flavor = "tap-preferred";
             bindings = <&kp>, <&mo>;
         };
 
@@ -127,6 +130,21 @@
             bindings = <&soft_off>;
             key-positions = <14 28 40>;
         };
+
+        esc_jk {
+            bindings = <&kp ESC>;
+            key-positions = <34 35>;
+        };
+
+        enter_kl {
+            bindings = <&kp ENTER>;
+            key-positions = <35 36>;
+        };
+
+        tab_cdot {
+            bindings = <&kp TAB>;
+            key-positions = <48 49>;
+        };
     };
 
     macros {
@@ -158,7 +176,7 @@
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
-            display-name = "LAYER0";
+            display-name = "base";
         };
 
         layer_1 {
@@ -170,7 +188,7 @@
 &kp C_MUTE  &trans           &trans          &trans           &trans           &trans             &mkp LCLK        &trans           &trans           &trans      &trans     &trans
             >;
 
-            display-name = "LAYER1";
+            display-name = "nav";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
@@ -183,20 +201,20 @@
 &trans     &trans        &trans          &trans        &trans        &trans          &mkp LCLK        &trans  &trans  &trans      &trans     &trans
             >;
 
-            display-name = "LAYER2";
+            display-name = "sys";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
         layer_3 {
             bindings = <
-&trans  &kp N1    &kp N2         &kp N3     &kp N4      &kp N5         &trans  &kp N6     &kp N7                &kp N8                 &kp N9            &kp N0             &rgb_ug RGB_COLOR_HSB(270,100,100)
-&trans  &kp EXCL  &kp AT         &kp HASH   &kp DOLLAR  &kp PERCENT    &trans  &kp CARET  &kp AMPS              &kp ASTRK              &kp N9            &kp N0             &trans
-&trans  &trans    &kp KP_DIVIDE  &kp MINUS  &kp PLUS    &kp PIPE       &trans  &kp EQUAL  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans
+&kp GRAVE  &kp N1    &kp N2         &kp N3     &kp N4      &kp N5         &trans  &kp N6     &kp N7                &kp N8                 &kp N9            &kp N0             &rgb_ug RGB_COLOR_HSB(270,100,100)
+&kp TILDE  &kp EXCL  &kp AT         &kp HASH   &kp DOLLAR  &kp PERCENT    &trans  &kp CARET  &kp AMPS              &kp ASTRK              &kp MINUS         &kp UNDER          &trans
+&kp COLON  &kp DQT   &kp KP_DIVIDE  &kp MINUS  &kp PLUS    &kp PIPE       &trans  &kp EQUAL  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans
 &trans  &trans    &trans         &trans     &trans      &kp UNDER      &trans  &kp BSLH   &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp LESS_THAN     &kp GREATER_THAN   &trans
 &trans  &trans    &trans         &trans     &trans      &trans         &trans  &trans     &trans                &trans                 &trans            &trans
             >;
 
-            display-name = "LAYER3";
+            display-name = "sym";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
@@ -209,7 +227,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
-            display-name = "LAYER4";
+            display-name = "extra";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
     };
