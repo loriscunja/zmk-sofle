@@ -29,7 +29,7 @@ layers:
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:keyboard-esc$$
   - A
-  - '&td_s'
+  - {t: '{', h: S}
   - D
   - F
   - G
@@ -41,9 +41,9 @@ layers:
   - {t: ;, s: ':'}
   - {t: '''', s: '"'}
   - $$mdi:apple-keyboard-shift$$
-  - '&td_z'
+  - {t: \, h: Z, s: '|'}
   - X
-  - '&td_c'
+  - {t: ;, h: C, s: ':'}
   - V
   - B
   - $$mdi:arrow-right-bold$$
